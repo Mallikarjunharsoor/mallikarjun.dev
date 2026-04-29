@@ -1,0 +1,65 @@
+[
+  {
+    "id": 1,
+    "image": "https://images.unsplash.com/photo-1770223859890-3e9fb861da47?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "title": "Portfolio Website",
+    "description": "A responsive personal portfolio website built with HTML, CSS, and JavaScript.",
+    "tags": ["HTML", "CSS", "JavaScript", "Responsive"],
+    "repolink": "https://github.com/username/portfolio-website",
+    "demolink": "https://username.github.io/portfolio-website"
+  },
+  {
+    "id": 2,
+    "image": "https://images.unsplash.com/photo-1772441936553-31bf98952dfc?q=80&w=735&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "title": "Todo App",
+    "description": "A simple todo application with add, edit, and delete functionality.",
+    "tags": ["React", "Hooks", "LocalStorage"],
+    "repolink": "https://github.com/username/todo-app",
+    "demolink": "https://todo-app-demo.netlify.app"
+  },
+  {
+    "id": 3,
+    "image": "https://images.unsplash.com/photo-1772442088636-f9ce2fba7135?q=80&w=735&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "title": "E‑Commerce API",
+    "description": "RESTful API for an e‑commerce backend with authentication and product management.",
+    "tags": ["Node.js", "Express", "MongoDB", "JWT"],
+    "repolink": "https://github.com/username/ecommerce-api",
+    "demolink": "https://ecommerce-api-docs.example.com"
+  },
+  {
+    "id": 4,
+    "image": "https://images.unsplash.com/photo-1772442088626-575e0f517315?q=80&w=735&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "title": "Chat Application",
+    "description": "Real‑time chat app with rooms and typing indicators.",
+    "tags": ["Socket.io", "Node.js", "Express"],
+    "repolink": "https://github.com/username/chat-app",
+    "demolink": "https://chat-app-demo.example.com"
+  },
+  {
+    "id": 5,
+    "image": "https://images.unsplash.com/photo-1772442198620-3674b427e59e?q=80&w=735&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "title": "Weather Dashboard",
+    "description": "Dashboard that fetches and displays weather data for multiple cities.",
+    "tags": ["React", "API", "Axios"],
+    "repolink": "https://github.com/username/weather-dashboard",
+    "demolink": "https://weather-dashboard-demo.netlify.app"
+  },
+  {
+    "id": 6,
+    "image": "https://images.unsplash.com/photo-1772678595035-4ff18bac6d93?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "title": "Blog CMS",
+    "description": "Content management system for creating and managing blog posts.",
+    "tags": ["Django", "PostgreSQL", "REST"],
+    "repolink": "https://github.com/username/blog-cms",
+    "demolink": "https://blog-cms-demo.example.com"
+  },
+  {
+    "id": 7,
+    "image": "https://images.unsplash.com/photo-1772615071604-f06863d231fd?q=80&w=689&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "title": "IoT Dashboard",
+    "description": "Dashboard to visualize sensor data from IoT devices in real time.",
+    "tags": ["IoT", "MQTT", "Node.js", "Chart.js"],
+    "repolink": "https://github.com/username/iot-dashboard",
+    "demolink": "https://iot-dashboard-demo.example.com"
+  }
+]
